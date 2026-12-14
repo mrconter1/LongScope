@@ -53,7 +53,13 @@ Created in approximately 1.5 hours, LongScope suggest an alternative approach to
 
 ## Getting Started
 
-To use LongScope, clone the repository and follow the setup instructions in the documentation. Sample scripts and usage examples are provided for easy implementation in LLM evaluations.
+LongScope is one Python 3 script with no dependencies. It prints one generated test (the facts, the question and the right answer), which you can paste into any LLM:
+
+```
+python TestGen.py
+```
+
+Change `N` at the bottom of `TestGen.py` to set how many facts are generated. There is no code that calls a model or scores answers.
 
 ## Acknowledgments and Contributions
 
